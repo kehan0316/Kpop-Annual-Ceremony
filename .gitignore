@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.local
+*.tsbuildinfo
+# Personal backups exported from the app
+kpop-ceremony-backup-*.json
